@@ -1,6 +1,6 @@
 # Networking Fundamentals (CCNA-Aligned)
 
-Personal study guide and lesson tracker for building a strong networking foundation.
+Personal study guide and lesson for strong networking foundation.
 
 ### Foundations & Switching
 * **01:** Networking Devices
